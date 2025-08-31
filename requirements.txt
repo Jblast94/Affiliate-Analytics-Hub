@@ -1,0 +1,5 @@
+supabase
+requests
+python-telegram-bot
+apscheduler
+python-dotenv
